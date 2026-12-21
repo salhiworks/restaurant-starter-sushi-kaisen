@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- These words match the content defaults (src/content/schema.ts) and the restaurant's settings.
+         A real restaurant changes them here once, before its first deploy (CUSTOMIZE.md). -->
+    <title>Kaisen Hand Roll Bar — Hand rolls on Hewitt Row, Los Angeles</title>
+    <meta name="description" content="Hand rolls, rolled to order at one long counter on Hewitt Row in the Arts District, Los Angeles. Sets of three, four or five. Order online for pickup or delivery.">
+    <meta name="theme-color" content="#ffffff">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Kaisen Hand Roll Bar">
+    <meta property="og:title" content="Kaisen Hand Roll Bar — five rolls, handed over in order">
+    <meta property="og:description" content="Hand rolls rolled to order on Hewitt Row, Los Angeles. Order online for pickup or delivery.">
+    <meta property="og:image" content="/photos/share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Five hand rolls in a row on a white marble counter, seen from above">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <!-- The rolls on the counter at the top of the home page are the largest picture: fetch them first.
+         The sizes and the widths are the home page's own <source>, so the browser picks the same file. -->
+    <link rel="preload" as="image" type="image/avif" href="/photos/hero.1280w.avif" imagesrcset="/photos/hero.640w.avif 640w, /photos/hero.960w.avif 960w, /photos/hero.1280w.avif 1280w, /photos/hero.1600w.avif 1600w, /photos/hero.2000w.avif 2000w, /photos/hero.2400w.avif 2400w" imagesizes="100vw" fetchpriority="high">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Kaisen Hand Roll Bar",
+        "servesCuisine": ["Japanese", "Sushi"],
+        "telephone": "+1-213-555-0148",
+        "email": "hello@kaisen-handroll.example",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "731 S. Hewitt Row",
+          "addressLocality": "Los Angeles",
+          "addressRegion": "CA",
+          "postalCode": "90013",
+          "addressCountry": "US"
+        },
+        "acceptsReservations": false,
+        "hasMenu": "/#menu"
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,1893 @@
+{
+  "format": "restaurant-engine-demo-fixture@1",
+  "source": "Snapshot of restaurant_admin_get_menu / _get_settings / _get_configuration from a local engine database configured by scripts/snapshot-fixture.mjs (fictional data).",
+  "menu": {
+    "locale": "en-US",
+    "currency": "USD",
+    "exponent": 2,
+    "revision": 1,
+    "timeZone": "America/Los_Angeles",
+    "allergens": [
+      {
+        "code": "gluten",
+        "label": "Cereals containing gluten",
+        "usedBy": 16,
+        "builtin": true
+      },
+      {
+        "code": "crustaceans",
+        "label": "Crustaceans",
+        "usedBy": 6,
+        "builtin": true
+      },
+      {
+        "code": "eggs",
+        "label": "Eggs",
+        "usedBy": 7,
+        "builtin": true
+      },
+      {
+        "code": "fish",
+        "label": "Fish",
+        "usedBy": 13,
+        "builtin": true
+      },
+      {
+        "code": "peanuts",
+        "label": "Peanuts",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "soybeans",
+        "label": "Soybeans",
+        "usedBy": 19,
+        "builtin": true
+      },
+      {
+        "code": "milk",
+        "label": "Milk",
+        "usedBy": 6,
+        "builtin": true
+      },
+      {
+        "code": "nuts",
+        "label": "Tree nuts",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "celery",
+        "label": "Celery",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "mustard",
+        "label": "Mustard",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "sesame",
+        "label": "Sesame",
+        "usedBy": 9,
+        "builtin": true
+      },
+      {
+        "code": "sulphites",
+        "label": "Sulphur dioxide and sulphites",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "lupin",
+        "label": "Lupin",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "molluscs",
+        "label": "Molluscs",
+        "usedBy": 4,
+        "builtin": true
+      }
+    ],
+    "categories": [
+      {
+        "id": "adfca193-3d71-4a16-b4af-f325e2fcf9d6",
+        "name": "Sets",
+        "items": [
+          {
+            "id": "64de9889-1c03-4436-b2a1-dfbcaea5adcb",
+            "name": "Three-roll set",
+            "image": "photos/set-3.jpg",
+            "price": 1650,
+            "visible": true,
+            "groupIds": [
+              "74610fdd-3375-4c7c-8b0a-963a157a0a10",
+              "57c59149-8f5a-46ff-a4c5-85d6c1683088",
+              "f257d69c-a71f-49e2-ba6e-d0d7233d59fe",
+              "db0f6af8-cb8f-46da-a4c5-6bd6825d036d"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:51:18.103Z",
+            "categoryId": "adfca193-3d71-4a16-b4af-f325e2fcf9d6",
+            "description": "Any three hand rolls from the counter. The way to start.",
+            "dietaryTags": [],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "0813f70c-c0e1-4f09-91fe-d63a192dcb6d",
+            "name": "Four-roll set",
+            "image": "photos/set-4.jpg",
+            "price": 2150,
+            "visible": true,
+            "groupIds": [
+              "4e293176-e8e3-4105-a18f-65ede3fa7f6b",
+              "57c59149-8f5a-46ff-a4c5-85d6c1683088",
+              "f257d69c-a71f-49e2-ba6e-d0d7233d59fe",
+              "db0f6af8-cb8f-46da-a4c5-6bd6825d036d"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:51:18.125Z",
+            "categoryId": "adfca193-3d71-4a16-b4af-f325e2fcf9d6",
+            "description": "Four hand rolls of your choice. Lunch for most people.",
+            "dietaryTags": [],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "1d0313c8-100e-4fc3-9d4a-65fd56a7b3e6",
+            "name": "Five-roll set",
+            "image": "photos/set-5.jpg",
+            "price": 2650,
+            "visible": true,
+            "groupIds": [
+              "903ead1a-f1a8-469c-a668-ab9f05cd2350",
+              "57c59149-8f5a-46ff-a4c5-85d6c1683088",
+              "f257d69c-a71f-49e2-ba6e-d0d7233d59fe",
+              "db0f6af8-cb8f-46da-a4c5-6bd6825d036d"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:51:18.135Z",
+            "categoryId": "adfca193-3d71-4a16-b4af-f325e2fcf9d6",
+            "description": "Five hand rolls of your choice, from cucumber to lobster.",
+            "dietaryTags": [],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T14:51:18.067Z",
+        "description": "Choose the rolls; we hand them over lightest first. Toro, lobster and ikura add a little."
+      },
+      {
+        "id": "71d96d78-0867-444f-9f84-d6504f853835",
+        "name": "Hand rolls",
+        "items": [
+          {
+            "id": "534bb5c9-f926-464c-ac10-d21c9345e49e",
+            "name": "Cucumber & avocado",
+            "image": "photos/cucumber.jpg",
+            "price": 450,
+            "visible": true,
+            "groupIds": [
+              "57c59149-8f5a-46ff-a4c5-85d6c1683088",
+              "db0f6af8-cb8f-46da-a4c5-6bd6825d036d"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:51:18.147Z",
+            "categoryId": "71d96d78-0867-444f-9f84-d6504f853835",
+            "description": "Persian cucumber, ripe avocado, toasted sesame.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "57168f9b-5e94-4e27-881a-bc3c6ef7fde8",
+            "name": "Yellowtail",
+            "image": "photos/yellowtail.jpg",
+            "price": 600,
+            "visible": true,
+            "groupIds": [
+              "57c59149-8f5a-46ff-a4c5-85d6c1683088",
+              "db0f6af8-cb8f-46da-a4c5-6bd6825d036d"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:51:18.175Z",
+            "categoryId": "71d96d78-0867-444f-9f84-d6504f853835",
+            "description": "Chopped yellowtail with scallion and a squeeze of lime.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "559abb48-fa28-47af-9ab3-f35fb4629aea",
+            "name": "Salmon",
+            "image": "photos/salmon.jpg",
+            "price": 575,
+            "visible": true,
+            "groupIds": [
+              "57c59149-8f5a-46ff-a4c5-85d6c1683088",
+              "db0f6af8-cb8f-46da-a4c5-6bd6825d036d"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:51:18.209Z",
+            "categoryId": "71d96d78-0867-444f-9f84-d6504f853835",
+            "description": "Chopped salmon, a little sea salt, toasted sesame.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "67ff6ed4-cc1e-4603-a3ab-a75ce04cc176",
+            "name": "Spicy tuna",
+            "image": "photos/spicy-tuna.jpg",
+            "price": 600,
+            "visible": true,
+            "groupIds": [
+              "57c59149-8f5a-46ff-a4c5-85d6c1683088",
+              "db0f6af8-cb8f-46da-a4c5-6bd6825d036d"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:51:18.226Z",
+            "categoryId": "71d96d78-0867-444f-9f84-d6504f853835",
+            "description": "Chopped tuna in chili oil and kewpie-style mayo.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "6c066104-1bf9-48b1-9f7e-80b4377056ff",
+            "name": "Bay scallop",
+            "image": "photos/scallop.jpg",
+            "price": 650,
+            "visible": true,
+            "groupIds": [
+              "57c59149-8f5a-46ff-a4c5-85d6c1683088",
+              "db0f6af8-cb8f-46da-a4c5-6bd6825d036d"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:51:18.233Z",
+            "categoryId": "71d96d78-0867-444f-9f84-d6504f853835",
+            "description": "Sweet bay scallops in yuzu mayo.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "44af6b7b-b9e7-41c4-a89d-ad421f33df22",
+            "name": "Blue crab",
+            "image": "photos/crab.jpg",
+            "price": 700,
+            "visible": true,
+            "groupIds": [
+              "57c59149-8f5a-46ff-a4c5-85d6c1683088",
+              "db0f6af8-cb8f-46da-a4c5-6bd6825d036d"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:51:18.240Z",
+            "categoryId": "71d96d78-0867-444f-9f84-d6504f853835",
+            "description": "Sweet blue crab, nothing else. Our most ordered roll.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "59e5322a-d850-49af-bf94-35f4d816500e",
+            "name": "Toro",
+            "image": "photos/toro.jpg",
+            "price": 850,
+            "visible": true,
+            "groupIds": [
+              "57c59149-8f5a-46ff-a4c5-85d6c1683088",
+              "db0f6af8-cb8f-46da-a4c5-6bd6825d036d"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:51:18.246Z",
+            "categoryId": "71d96d78-0867-444f-9f84-d6504f853835",
+            "description": "Chopped fatty tuna with scallion.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "752d9d81-306c-4b4e-9787-b096fff05653",
+            "name": "Lobster",
+            "image": "photos/lobster.jpg",
+            "price": 925,
+            "visible": true,
+            "groupIds": [
+              "57c59149-8f5a-46ff-a4c5-85d6c1683088",
+              "db0f6af8-cb8f-46da-a4c5-6bd6825d036d"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:51:18.253Z",
+            "categoryId": "71d96d78-0867-444f-9f84-d6504f853835",
+            "description": "Maine lobster warmed in lemon butter.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "b9b171e0-15be-4bc9-afed-4917dedd3bbe",
+            "name": "Ikura",
+            "image": "photos/ikura.jpg",
+            "price": 900,
+            "visible": true,
+            "groupIds": [
+              "57c59149-8f5a-46ff-a4c5-85d6c1683088",
+              "db0f6af8-cb8f-46da-a4c5-6bd6825d036d"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": false,
+            "updatedAt": "2026-12-21T14:51:18.396Z",
+            "categoryId": "71d96d78-0867-444f-9f84-d6504f853835",
+            "description": "Salmon roe cured in soy and sake. When it is gone, it is gone.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T14:51:18.075Z",
+        "description": "One at a time, rolled when you order. For takeout the nori travels in its own sleeve, so it still cracks."
+      },
+      {
+        "id": "f7d95984-fdde-4189-921d-665f30bb9d57",
+        "name": "Sashimi & bowls",
+        "items": [
+          {
+            "id": "9738b614-c73b-4ff4-b212-a9ef179fe59d",
+            "name": "Sashimi",
+            "image": "photos/sashimi.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "57c59149-8f5a-46ff-a4c5-85d6c1683088"
+            ],
+            "variants": [
+              {
+                "id": "1c0ffd3d-7906-46d8-abc1-6622e9e797c4",
+                "name": "Six pieces",
+                "price": 1600,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "bd239b7f-97ff-4f59-a1a8-2907efc1167c",
+                "name": "Nine pieces",
+                "price": 2300,
+                "available": false,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:51:18.266Z",
+            "categoryId": "f7d95984-fdde-4189-921d-665f30bb9d57",
+            "description": "The day’s fish, sliced to order: salmon, yellowtail and tuna.",
+            "dietaryTags": [],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "80fc29ed-9238-4304-8a0b-8061607f433f",
+            "name": "Yellowtail & ponzu",
+            "image": null,
+            "price": 1500,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:51:18.274Z",
+            "categoryId": "f7d95984-fdde-4189-921d-665f30bb9d57",
+            "description": "Six slices of yellowtail with ponzu, serrano and cilantro.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "b4c88b6e-6c45-4ad7-81cb-c68ec0fa6e3d",
+            "name": "Chirashi bowl",
+            "image": "photos/chirashi.jpg",
+            "price": 2250,
+            "visible": true,
+            "groupIds": [
+              "b91ea657-0172-4eca-8e76-74064a544fdc",
+              "57c59149-8f5a-46ff-a4c5-85d6c1683088"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:51:18.280Z",
+            "categoryId": "f7d95984-fdde-4189-921d-665f30bb9d57",
+            "description": "Sushi rice under salmon, yellowtail, tuna, blue crab and tamago.",
+            "dietaryTags": [],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "f913ec55-4cf0-44dc-beec-87bafc724227",
+            "name": "Toro & scallion bowl",
+            "image": "photos/negitoro.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b91ea657-0172-4eca-8e76-74064a544fdc",
+              "57c59149-8f5a-46ff-a4c5-85d6c1683088"
+            ],
+            "variants": [
+              {
+                "id": "b396223e-7678-466a-a9d6-9a4c5a1e49d0",
+                "name": "Regular",
+                "price": 1750,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "99484000-4c98-4edb-bfb4-b87886f578be",
+                "name": "Large",
+                "price": 2250,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:51:18.287Z",
+            "categoryId": "f7d95984-fdde-4189-921d-665f30bb9d57",
+            "description": "Chopped toro and scallion over sushi rice, with pickled daikon.",
+            "dietaryTags": [],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T14:51:18.081Z",
+        "description": "Sliced to order from the same fish as the rolls."
+      },
+      {
+        "id": "80fa7f04-f493-43a9-8408-631039e4e08e",
+        "name": "Small plates",
+        "items": [
+          {
+            "id": "a3dd7370-330f-48c9-a704-1ca1c8e95638",
+            "name": "Edamame",
+            "image": null,
+            "price": 550,
+            "visible": true,
+            "groupIds": [
+              "c3f299b0-4aa5-4215-95f6-3b686d38a786"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:51:18.294Z",
+            "categoryId": "80fa7f04-f493-43a9-8408-631039e4e08e",
+            "description": "Warm, in the pod.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": null,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "948c2232-87f9-4af6-ae5f-b211c96cd0c3",
+            "name": "Miso soup",
+            "image": null,
+            "price": 350,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:51:18.300Z",
+            "categoryId": "80fa7f04-f493-43a9-8408-631039e4e08e",
+            "description": "White miso, tofu, wakame and scallion, made with bonito dashi.",
+            "dietaryTags": [
+              "gluten_free"
+            ],
+            "maxQuantity": null,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "96dbcf80-2760-48f4-9d60-a232c9799e57",
+            "name": "Cucumber salad",
+            "image": null,
+            "price": 400,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:51:18.306Z",
+            "categoryId": "80fa7f04-f493-43a9-8408-631039e4e08e",
+            "description": "Persian cucumbers in rice vinegar with sesame.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": null,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "139dbcc2-ba97-49b3-9e15-4d816a70c5e4",
+            "name": "Seaweed salad",
+            "image": null,
+            "price": 500,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:51:18.312Z",
+            "categoryId": "80fa7f04-f493-43a9-8408-631039e4e08e",
+            "description": "Wakame, sesame and a little chili.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": null,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T14:51:18.086Z",
+        "description": "To start, or alongside."
+      },
+      {
+        "id": "ce0782ed-9d00-419c-8ac2-1108dbd8e092",
+        "name": "Tea & drinks",
+        "items": [
+          {
+            "id": "5c7cf1e2-b535-4892-874f-a6b3e017e3e5",
+            "name": "Iced matcha",
+            "image": "photos/matcha.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "d93d4f08-237a-4f4b-be8d-a05a7a84ea07"
+            ],
+            "variants": [
+              {
+                "id": "93447e41-2169-4712-9276-8d7829669847",
+                "name": "12 oz",
+                "price": 550,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "f8afab9f-300a-4489-8594-0f721c1cd68a",
+                "name": "16 oz",
+                "price": 650,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "milk",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:51:18.317Z",
+            "categoryId": "ce0782ed-9d00-419c-8ac2-1108dbd8e092",
+            "description": "Ceremonial-grade matcha over ice.",
+            "dietaryTags": [
+              "vegetarian",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "6bc53294-0b0a-4941-982b-2e2b2a8e640e",
+            "name": "Hojicha",
+            "image": null,
+            "price": 375,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T14:51:18.325Z",
+            "categoryId": "ce0782ed-9d00-419c-8ac2-1108dbd8e092",
+            "description": "Roasted green tea, hot. Low in caffeine.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "d0cc9186-7ae9-4f25-ae60-d414391c3a6f",
+            "name": "Yuzu soda",
+            "image": null,
+            "price": 475,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T14:51:18.330Z",
+            "categoryId": "ce0782ed-9d00-419c-8ac2-1108dbd8e092",
+            "description": "Yuzu juice, cane sugar, sparkling water.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "9675253e-70f3-4f08-b865-1c807776b646",
+            "name": "Sparkling water",
+            "image": null,
+            "price": 300,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T14:51:18.337Z",
+            "categoryId": "ce0782ed-9d00-419c-8ac2-1108dbd8e092",
+            "description": "",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T14:51:18.092Z",
+        "description": "Matcha is whisked to order."
+      },
+      {
+        "id": "b3ccfa62-2368-4ef2-9b82-86c62f187b65",
+        "name": "Dessert",
+        "items": [
+          {
+            "id": "fc91d349-9d51-48c5-a672-89df4b905056",
+            "name": "Mochi ice cream",
+            "image": "photos/mochi.jpg",
+            "price": 650,
+            "visible": true,
+            "groupIds": [
+              "6e9de320-d2c2-421b-a5c0-539215b3b210"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:51:18.342Z",
+            "categoryId": "b3ccfa62-2368-4ef2-9b82-86c62f187b65",
+            "description": "Two pieces of ice cream wrapped in soft mochi.",
+            "dietaryTags": [
+              "vegetarian",
+              "gluten_free"
+            ],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T14:51:18.097Z",
+        "description": ""
+      }
+    ],
+    "dietaryTags": [
+      {
+        "code": "vegetarian",
+        "label": "Vegetarian",
+        "usedBy": 2,
+        "builtin": true
+      },
+      {
+        "code": "vegan",
+        "label": "Vegan",
+        "usedBy": 7,
+        "builtin": true
+      },
+      {
+        "code": "gluten_free",
+        "label": "Gluten-free",
+        "usedBy": 8,
+        "builtin": true
+      },
+      {
+        "code": "dairy_free",
+        "label": "Dairy-free",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "halal",
+        "label": "Halal",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "kosher",
+        "label": "Kosher",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "spicy",
+        "label": "Spicy",
+        "usedBy": 2,
+        "builtin": true
+      }
+    ],
+    "nextOpening": "2026-12-22T08:00:00.000Z",
+    "modifierGroups": [
+      {
+        "id": "db0f6af8-cb8f-46da-a4c5-6bd6825d036d",
+        "max": 3,
+        "min": 0,
+        "name": "Leave off",
+        "usedBy": 12,
+        "options": [
+          {
+            "id": "91e8ec62-a483-4818-aa73-4c187dd3d86b",
+            "name": "No scallion",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "28862045-1572-4406-9537-da01027eedd6",
+            "name": "No sesame",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "b5f69e4b-ae0a-43f5-8d92-2ee57226a0ab",
+            "name": "No wasabi",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:51:18.022Z",
+        "description": ""
+      },
+      {
+        "id": "d93d4f08-237a-4f4b-be8d-a05a7a84ea07",
+        "max": 1,
+        "min": 1,
+        "name": "Milk",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "be50813b-a808-44c4-9043-16b398932c64",
+            "name": "No milk",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "623a99ca-f11f-494f-8e28-c8d0416a9706",
+            "name": "Whole milk",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "4ccfe5c7-5486-4641-84d7-14ab3b3f4f6e",
+            "name": "Oat milk",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:51:18.052Z",
+        "description": ""
+      },
+      {
+        "id": "f257d69c-a71f-49e2-ba6e-d0d7233d59fe",
+        "max": 3,
+        "min": 0,
+        "name": "On the side",
+        "usedBy": 3,
+        "options": [
+          {
+            "id": "c80ad0e0-8f0f-4756-b978-56b8d309ac7c",
+            "name": "Miso soup",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 350,
+            "availableAgainAt": null
+          },
+          {
+            "id": "76ad73f2-44ad-44e7-9ee7-cf1baf7e97fc",
+            "name": "Edamame",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 450,
+            "availableAgainAt": null
+          },
+          {
+            "id": "d531b3f4-36fb-471f-a723-efdf5e207c0e",
+            "name": "Cucumber salad",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 400,
+            "availableAgainAt": null
+          },
+          {
+            "id": "4bd4f53b-7d8d-4111-b5c0-8eb54302b96e",
+            "name": "Extra pickled ginger",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "1579ef9d-324b-4dd9-a697-1b68d0898e8c",
+            "name": "Extra wasabi",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:51:17.976Z",
+        "description": "Up to three."
+      },
+      {
+        "id": "b91ea657-0172-4eca-8e76-74064a544fdc",
+        "max": 1,
+        "min": 1,
+        "name": "Rice",
+        "usedBy": 2,
+        "options": [
+          {
+            "id": "d3e1ba59-164e-42b1-8fb5-92ac2a72603d",
+            "name": "Sushi rice",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "8fea5ecc-73b0-4493-9684-54e200794f2c",
+            "name": "Brown sushi rice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:51:18.037Z",
+        "description": ""
+      },
+      {
+        "id": "c3f299b0-4aa5-4215-95f6-3b686d38a786",
+        "max": 1,
+        "min": 1,
+        "name": "Seasoning",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "0a5e520c-8bc9-4322-be27-496479746080",
+            "name": "Sea salt",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "6141b2dc-4f10-4ec8-a32e-9028f8ea5ede",
+            "name": "Spicy garlic",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:51:18.045Z",
+        "description": ""
+      },
+      {
+        "id": "57c59149-8f5a-46ff-a4c5-85d6c1683088",
+        "max": 1,
+        "min": 1,
+        "name": "Soy sauce",
+        "usedBy": 15,
+        "options": [
+          {
+            "id": "a6f18633-06ee-4174-b814-e49c5d15238d",
+            "name": "Regular soy",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "dec8c69a-11d2-4c76-989d-40eb7eafc95a",
+            "name": "Low-sodium soy",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "f4b29e38-8426-4a53-b0b8-8c32e86304f1",
+            "name": "Gluten-free tamari",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:51:17.955Z",
+        "description": ""
+      },
+      {
+        "id": "6e9de320-d2c2-421b-a5c0-539215b3b210",
+        "max": 2,
+        "min": 2,
+        "name": "Two flavors",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "7f522687-8e78-4547-90b7-ee40bcd569b0",
+            "name": "Matcha",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "ee3d5890-341f-4e58-a814-ce7a0288a784",
+            "name": "Black sesame",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "f3cfdb06-9239-4ade-ad6c-2a60561d7fd3",
+            "name": "Mango",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "df653361-1c48-45d7-a328-e80b648e83c5",
+            "name": "Strawberry",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "7786648a-f12c-43b7-961a-dec4c7a8bbde",
+            "name": "Yuzu",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:51:18.060Z",
+        "description": "Two different flavors."
+      },
+      {
+        "id": "903ead1a-f1a8-469c-a668-ab9f05cd2350",
+        "max": 5,
+        "min": 5,
+        "name": "Your five rolls",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "1da79118-1744-4302-828e-684f86f3c1c0",
+            "name": "Cucumber & avocado",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "97c0c9b2-de2f-4e61-bc8c-b885d2ed40e7",
+            "name": "Yellowtail",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "34a033af-5fd8-49bd-83b3-9ea182ffc412",
+            "name": "Salmon",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "eba425b9-1ce1-4570-820a-5b30bb7c01e9",
+            "name": "Spicy tuna",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "6c258767-4c0a-4b01-b3ac-52069bf1c81a",
+            "name": "Bay scallop",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "47f44e37-8651-4716-a45f-d72cc0620f27",
+            "name": "Blue crab",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "34ab6de3-8925-4b4a-9e39-fbd8a4a9a17f",
+            "name": "Toro",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 200,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e53f8f85-27b0-4e64-89e3-4509f29ca6e5",
+            "name": "Lobster",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 300,
+            "availableAgainAt": null
+          },
+          {
+            "id": "d734b564-7a74-42a5-95cd-c711833de79c",
+            "name": "Ikura",
+            "available": false,
+            "isDefault": false,
+            "priceDelta": 300,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:51:17.917Z",
+        "description": "Listed lightest to richest, the order to eat them."
+      },
+      {
+        "id": "4e293176-e8e3-4105-a18f-65ede3fa7f6b",
+        "max": 4,
+        "min": 4,
+        "name": "Your four rolls",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "a5b67945-27df-4314-bb2b-953de9d1d49c",
+            "name": "Cucumber & avocado",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "6d358c24-2263-4168-9f0d-d0d18b0e21c3",
+            "name": "Yellowtail",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "5b22f63b-55e0-4f75-bf09-80ead910cb77",
+            "name": "Salmon",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "f99c4ddc-6524-42c9-ab1c-810e9eb97551",
+            "name": "Spicy tuna",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "b21ee5f4-f5be-421c-ab9d-d7fc664a1fd5",
+            "name": "Bay scallop",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "c6250899-a465-46ff-9cf9-6355d61ef74f",
+            "name": "Blue crab",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "5b4324aa-c935-4d75-8712-024200dcd2e6",
+            "name": "Toro",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 200,
+            "availableAgainAt": null
+          },
+          {
+            "id": "72cb8f37-c8b9-4d98-9cfd-fc832b20f304",
+            "name": "Lobster",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 300,
+            "availableAgainAt": null
+          },
+          {
+            "id": "ab5cfc14-9229-4807-9795-a6d6cf066182",
+            "name": "Ikura",
+            "available": false,
+            "isDefault": false,
+            "priceDelta": 300,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:51:17.895Z",
+        "description": "Listed lightest to richest, the order to eat them."
+      },
+      {
+        "id": "74610fdd-3375-4c7c-8b0a-963a157a0a10",
+        "max": 3,
+        "min": 3,
+        "name": "Your three rolls",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "6acaf5e5-67bb-48e9-acb7-393e7caf95a6",
+            "name": "Cucumber & avocado",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "41b98676-1d91-4d36-8d41-0ca496d115a8",
+            "name": "Yellowtail",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "689b4c94-672c-4c2a-9ab8-e7e0fab4a27d",
+            "name": "Salmon",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "dea1b61f-a9c2-4d34-a263-6a3940dc3de1",
+            "name": "Spicy tuna",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "7be470cc-6e8b-458d-9113-c62dd7a2abd9",
+            "name": "Bay scallop",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "f24f16a7-c087-4733-8d0d-05f8faeb0512",
+            "name": "Blue crab",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "cb0c79bb-6808-4a5e-9943-c20827760fb5",
+            "name": "Toro",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 200,
+            "availableAgainAt": null
+          },
+          {
+            "id": "c54957cf-8c78-4d8f-81c2-1cd520c83978",
+            "name": "Lobster",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 300,
+            "availableAgainAt": null
+          },
+          {
+            "id": "5079cce5-ab67-4d63-ae8d-d46ada85b909",
+            "name": "Ikura",
+            "available": false,
+            "isDefault": false,
+            "priceDelta": 300,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:51:17.877Z",
+        "description": "Listed lightest to richest, the order to eat them."
+      }
+    ]
+  },
+  "settings": {
+    "businessName": "Kaisen Hand Roll Bar",
+    "phone": "+12135550148",
+    "email": "hello@kaisen-handroll.example",
+    "addressLine1": "731 S. Hewitt Row",
+    "addressLine2": null,
+    "locality": "Los Angeles",
+    "region": "CA",
+    "postcode": "90013",
+    "countryCode": "US",
+    "currency": "USD",
+    "locale": "en-US",
+    "timeZone": "America/Los_Angeles",
+    "taxMode": "exclusive",
+    "taxRatePpm": 95000,
+    "taxLabel": "Sales tax",
+    "taxDeliveryFee": false,
+    "acceptanceMode": "manual",
+    "acceptanceExpiryMinutes": 10,
+    "emailRequired": true,
+    "pickupEnabled": true,
+    "pickupPrepMinutes": 15,
+    "pickupMinimum": 0,
+    "deliveryEnabled": true,
+    "deliveryPrepMinutes": 40,
+    "laterTodayEnabled": true,
+    "scheduledDaysAhead": 3,
+    "slotMinutes": 15,
+    "slotCapacity": null,
+    "maxLines": 30,
+    "maxQuantityPerLine": 50,
+    "maxItemsPerOrder": 200,
+    "maxOpenOrdersPerPhone": 3,
+    "ordersPerHourCap": 200,
+    "retentionDays": 90,
+    "trackingAccessDays": 7
+  },
+  "configuration": {
+    "hours": {
+      "opening": [
+        {
+          "opens": "11:30",
+          "closes": "15:00",
+          "weekday": 2
+        },
+        {
+          "opens": "17:00",
+          "closes": "21:30",
+          "weekday": 2
+        },
+        {
+          "opens": "11:30",
+          "closes": "15:00",
+          "weekday": 3
+        },
+        {
+          "opens": "17:00",
+          "closes": "21:30",
+          "weekday": 3
+        },
+        {
+          "opens": "11:30",
+          "closes": "15:00",
+          "weekday": 4
+        },
+        {
+          "opens": "17:00",
+          "closes": "21:30",
+          "weekday": 4
+        },
+        {
+          "opens": "11:30",
+          "closes": "15:00",
+          "weekday": 5
+        },
+        {
+          "opens": "17:00",
+          "closes": "22:30",
+          "weekday": 5
+        },
+        {
+          "opens": "11:30",
+          "closes": "15:00",
+          "weekday": 6
+        },
+        {
+          "opens": "17:00",
+          "closes": "22:30",
+          "weekday": 6
+        },
+        {
+          "opens": "11:30",
+          "closes": "15:00",
+          "weekday": 7
+        },
+        {
+          "opens": "17:00",
+          "closes": "21:00",
+          "weekday": 7
+        }
+      ],
+      "ordering": [
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 1
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 2
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 3
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 4
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 5
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 6
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 7
+        }
+      ]
+    },
+    "closures": [],
+    "deliveryZones": [
+      {
+        "id": "83e98a4b-d55c-480b-b6b3-a16eaf71a301",
+        "fee": 299,
+        "name": "Arts District & Little Tokyo",
+        "active": true,
+        "minimum": 1800,
+        "freeOver": 4500,
+        "postcodes": [],
+        "updatedAt": "2026-12-21T14:51:17.789Z"
+      },
+      {
+        "id": "42ebdfe6-40d3-4d1c-b3bd-19ed6ded22e5",
+        "fee": 349,
+        "name": "Downtown",
+        "active": true,
+        "minimum": 2000,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "90014"
+          },
+          {
+            "match": "exact",
+            "postcode": "90071"
+          }
+        ],
+        "updatedAt": "2026-12-21T14:51:17.806Z"
+      },
+      {
+        "id": "897174b2-28d9-4e6b-bc75-f16fdf716f28",
+        "fee": 499,
+        "name": "Boyle Heights",
+        "active": true,
+        "minimum": 2500,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "90033"
+          }
+        ],
+        "updatedAt": "2026-12-21T14:51:17.817Z"
+      },
+      {
+        "id": "c4c71d29-6149-4392-b96f-dbcb41c26891",
+        "fee": 549,
+        "name": "Echo Park",
+        "active": false,
+        "minimum": 3000,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "90026"
+          }
+        ],
+        "updatedAt": "2026-12-21T14:51:17.840Z"
+      }
+    ],
+    "paymentMethods": [
+      {
+        "code": "cash",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "card_in_person",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "online",
+        "kind": "online",
+        "pickup": true,
+        "enabled": false,
+        "delivery": true,
+        "available": false
+      }
+    ]
+  }
+}

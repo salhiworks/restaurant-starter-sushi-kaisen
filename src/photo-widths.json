@@ -1,0 +1,125 @@
+{
+  "photos/hero.jpg": [
+    640,
+    960,
+    1280,
+    1600,
+    2000,
+    2400
+  ],
+  "photos/share.jpg": [],
+  "photos/set-3.jpg": [
+    480,
+    720,
+    960,
+    1200
+  ],
+  "photos/set-4.jpg": [
+    480,
+    720,
+    960,
+    1200
+  ],
+  "photos/set-5.jpg": [
+    480,
+    720,
+    960,
+    1200
+  ],
+  "photos/cucumber.jpg": [
+    320,
+    480,
+    640,
+    800
+  ],
+  "photos/yellowtail.jpg": [
+    320,
+    480,
+    640,
+    800
+  ],
+  "photos/salmon.jpg": [
+    320,
+    480,
+    640,
+    800
+  ],
+  "photos/spicy-tuna.jpg": [
+    320,
+    480,
+    640,
+    800
+  ],
+  "photos/scallop.jpg": [
+    320,
+    480,
+    640,
+    800
+  ],
+  "photos/crab.jpg": [
+    320,
+    480,
+    640,
+    800
+  ],
+  "photos/toro.jpg": [
+    320,
+    480,
+    640,
+    800
+  ],
+  "photos/lobster.jpg": [
+    320,
+    480,
+    640,
+    800
+  ],
+  "photos/ikura.jpg": [
+    320,
+    480,
+    640,
+    800
+  ],
+  "photos/sashimi.jpg": [
+    480,
+    720,
+    960,
+    1200
+  ],
+  "photos/chirashi.jpg": [
+    480,
+    720,
+    960,
+    1200
+  ],
+  "photos/negitoro.jpg": [
+    480,
+    720,
+    960,
+    1200
+  ],
+  "photos/matcha.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/mochi.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/room.jpg": [
+    640,
+    960,
+    1280,
+    1600
+  ],
+  "photos/prep.jpg": [
+    640,
+    960,
+    1280,
+    1600
+  ]
+}

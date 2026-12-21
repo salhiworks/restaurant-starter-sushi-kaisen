@@ -1,0 +1,316 @@
+{
+ "note": "Crops for scripts/process-photos.mjs. Masters live outside git in masters/sushi-kaisen (see PHOTOS.md). Every photo here was generated with AI on the owner's Higgsfield account; a real restaurant replaces them with its own.",
+ "photos": [
+  {
+   "name": "hero",
+   "master": "generated/hero",
+   "ratio": "16:9",
+   "width": 2400,
+   "position": "centre",
+   "widths": [
+    640,
+    960,
+    1280,
+    1600,
+    2000,
+    2400
+   ],
+   "avif": true,
+   "alt": "Five hand rolls in a row on a white marble counter, seen from above: yellowtail, salmon, blue crab, toro and lobster"
+  },
+  {
+   "name": "share",
+   "master": "generated/hero",
+   "ratio": "40:21",
+   "width": 1200,
+   "position": "centre",
+   "widths": [],
+   "alt": "Five hand rolls in a row on a white marble counter, seen from above"
+  },
+  {
+   "name": "set-3",
+   "master": "generated/set-3",
+   "ratio": "3:2",
+   "width": 1200,
+   "position": "centre",
+   "widths": [
+    480,
+    720,
+    960,
+    1200
+   ],
+   "avif": true,
+   "alt": "Three hand rolls in a row: cucumber and avocado, salmon, blue crab"
+  },
+  {
+   "name": "set-4",
+   "master": "generated/set-4",
+   "ratio": "3:2",
+   "width": 1200,
+   "position": "centre",
+   "widths": [
+    480,
+    720,
+    960,
+    1200
+   ],
+   "avif": true,
+   "alt": "Four hand rolls in a row: yellowtail, spicy tuna, bay scallop, toro"
+  },
+  {
+   "name": "set-5",
+   "master": "generated/hero",
+   "ratio": "3:2",
+   "width": 1200,
+   "position": "centre",
+   "widths": [
+    480,
+    720,
+    960,
+    1200
+   ],
+   "avif": true,
+   "alt": "Five hand rolls in a row: yellowtail, salmon, blue crab, toro, lobster"
+  },
+  {
+   "name": "cucumber",
+   "master": "generated/cucumber",
+   "ratio": "4:5",
+   "width": 800,
+   "position": "centre",
+   "widths": [
+    320,
+    480,
+    640,
+    800
+   ],
+   "avif": true,
+   "alt": "A cucumber and avocado hand roll with sesame, from above"
+  },
+  {
+   "name": "yellowtail",
+   "master": "generated/yellowtail",
+   "ratio": "4:5",
+   "width": 800,
+   "position": "centre",
+   "widths": [
+    320,
+    480,
+    640,
+    800
+   ],
+   "avif": true,
+   "alt": "A chopped yellowtail and scallion hand roll, from above"
+  },
+  {
+   "name": "salmon",
+   "master": "generated/salmon",
+   "ratio": "4:5",
+   "width": 800,
+   "position": "centre",
+   "widths": [
+    320,
+    480,
+    640,
+    800
+   ],
+   "avif": true,
+   "alt": "A chopped salmon hand roll with sesame, from above"
+  },
+  {
+   "name": "spicy-tuna",
+   "master": "generated/spicy-tuna",
+   "ratio": "4:5",
+   "width": 800,
+   "position": "centre",
+   "widths": [
+    320,
+    480,
+    640,
+    800
+   ],
+   "avif": true,
+   "alt": "A spicy tuna hand roll with chili oil and mayo, from above"
+  },
+  {
+   "name": "scallop",
+   "master": "generated/scallop",
+   "ratio": "4:5",
+   "width": 800,
+   "position": "centre",
+   "widths": [
+    320,
+    480,
+    640,
+    800
+   ],
+   "avif": true,
+   "alt": "A bay scallop hand roll in yuzu mayo with chives, from above"
+  },
+  {
+   "name": "crab",
+   "master": "generated/crab",
+   "ratio": "4:5",
+   "width": 800,
+   "position": "centre",
+   "widths": [
+    320,
+    480,
+    640,
+    800
+   ],
+   "avif": true,
+   "alt": "A blue crab hand roll, from above"
+  },
+  {
+   "name": "toro",
+   "master": "generated/toro",
+   "ratio": "4:5",
+   "width": 800,
+   "position": "centre",
+   "widths": [
+    320,
+    480,
+    640,
+    800
+   ],
+   "avif": true,
+   "alt": "A toro and scallion hand roll, from above"
+  },
+  {
+   "name": "lobster",
+   "master": "generated/lobster",
+   "ratio": "4:5",
+   "width": 800,
+   "position": "centre",
+   "widths": [
+    320,
+    480,
+    640,
+    800
+   ],
+   "avif": true,
+   "alt": "A lobster hand roll with lemon butter and chives, from above"
+  },
+  {
+   "name": "ikura",
+   "master": "generated/ikura",
+   "ratio": "4:5",
+   "width": 800,
+   "position": "centre",
+   "widths": [
+    320,
+    480,
+    640,
+    800
+   ],
+   "avif": true,
+   "alt": "A hand roll heaped with salmon roe, from above"
+  },
+  {
+   "name": "sashimi",
+   "master": "generated/sashimi",
+   "ratio": "4:3",
+   "width": 1200,
+   "position": "centre",
+   "widths": [
+    480,
+    720,
+    960,
+    1200
+   ],
+   "avif": true,
+   "alt": "Six slices of sashimi on a white plate: salmon, yellowtail and tuna, with daikon and a shiso leaf"
+  },
+  {
+   "name": "chirashi",
+   "master": "generated/chirashi",
+   "ratio": "4:3",
+   "width": 1200,
+   "position": "centre",
+   "widths": [
+    480,
+    720,
+    960,
+    1200
+   ],
+   "avif": true,
+   "alt": "A chirashi bowl: salmon, yellowtail, tuna, blue crab and tamago over sushi rice"
+  },
+  {
+   "name": "negitoro",
+   "master": "generated/negitoro",
+   "ratio": "4:3",
+   "width": 1200,
+   "position": "centre",
+   "widths": [
+    480,
+    720,
+    960,
+    1200
+   ],
+   "avif": true,
+   "alt": "A bowl of chopped toro and scallion over rice with pickled daikon"
+  },
+  {
+   "name": "matcha",
+   "master": "generated/matcha",
+   "ratio": "1:1",
+   "width": 960,
+   "position": "centre",
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "An iced matcha in a clear glass, from above"
+  },
+  {
+   "name": "mochi",
+   "master": "generated/mochi",
+   "ratio": "1:1",
+   "width": 960,
+   "position": "centre",
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Two pieces of mochi ice cream, matcha and black sesame, on a white plate"
+  },
+  {
+   "name": "room",
+   "master": "generated/room",
+   "ratio": "3:2",
+   "width": 1600,
+   "position": "centre",
+   "widths": [
+    640,
+    960,
+    1280,
+    1600
+   ],
+   "avif": true,
+   "alt": "The counter: one long white marble bar with oak stools under tall steel windows"
+  },
+  {
+   "name": "prep",
+   "master": "generated/prep",
+   "ratio": "3:2",
+   "width": 1600,
+   "position": "centre",
+   "widths": [
+    640,
+    960,
+    1280,
+    1600
+   ],
+   "avif": true,
+   "alt": "A sheet of nori with a line of rice, beside small dishes of salmon, crab and scallion"
+  }
+ ]
+}
