@@ -9,6 +9,9 @@ code. A few things are set once in the files, before the first deploy.
   rice, milk, mochi flavors), what is sold out, opening and ordering hours,
   closures, delivery areas, payment methods, tax, pausing orders.** The
   website shows them as the dashboard sets them.
+- **Allergens** are set per item. An item should list everything its choices can
+  bring too (a milk, a dip, an extra, a bread), as "may contain" when it depends
+  on the choice. The demo's menu is fictional: enter what your own recipes hold.
 - **Sets:** a set is an item whose one choice asks for exactly as many rolls
   as the set holds ("Your three rolls": choose 3, at least 3 and at most 3).
   List the rolls in that choice lightest first: the set's window numbers its

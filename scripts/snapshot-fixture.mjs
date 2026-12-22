@@ -80,7 +80,50 @@ try {
   await call('restaurant_admin_save_payment_methods', { p_methods: [{ code: 'cash', enabled: true, pickup: true, delivery: true }, { code: 'card_in_person', enabled: true, pickup: true, delivery: true }] });
 
   // ---- Option groups --------------------------------------------------------
-  const group = async (g) => (await call('restaurant_admin_save_modifier_group', { p_group: g })).id;
+  // What an option brings into a dish. Every dish that offers it says "may contain",
+  // so a choice never adds an allergen the page did not mention.
+  const BRINGS = {
+    'Bay scallop': ['eggs', 'molluscs'],
+    'Black sesame': ['milk', 'sesame'],
+    'Blue crab': ['crustaceans'],
+    'Cucumber & avocado': ['sesame'],
+    'Cucumber salad': ['sesame'],
+    'Edamame': ['soybeans'],
+    'Gluten-free tamari': ['soybeans'],
+    'Ikura': ['gluten', 'fish', 'soybeans'],
+    'Lobster': ['crustaceans', 'milk'],
+    'Low-sodium soy': ['gluten', 'soybeans'],
+    'Mango': ['milk'],
+    'Matcha': ['milk'],
+    'Miso soup': ['fish', 'soybeans'],
+    'Oat milk': ['gluten'],
+    'Regular soy': ['gluten', 'soybeans'],
+    'Salmon': ['fish', 'sesame'],
+    'Spicy tuna': ['eggs', 'fish', 'sesame'],
+    'Strawberry': ['milk'],
+    'Toro': ['fish'],
+    'Whole milk': ['milk'],
+    'Yellowtail': ['fish'],
+    'Yuzu': ['milk'],
+  };
+  const broughtBy = new Map();
+  const group = async (g) => {
+    const { id } = await call('restaurant_admin_save_modifier_group', { p_group: g });
+    broughtBy.set(id, g.options.flatMap((x) => BRINGS[x.name] ?? []));
+    return id;
+  };
+  const withOptions = (i) => {
+    if (!i.allergens) return i;
+    const stated = new Set(i.allergens.map((x) => x.code));
+    const added = [...new Set((i.groupIds ?? []).flatMap((id) => broughtBy.get(id) ?? []))].filter((code) => !stated.has(code));
+    // A dish is not called gluten-free or dairy-free when one of its own options is not.
+    const off = [added.includes('gluten') && 'gluten_free', added.includes('milk') && 'dairy_free'];
+    return {
+      ...i,
+      allergens: [...i.allergens, ...added.map((code) => ({ code, level: 'may_contain' }))],
+      ...(i.dietaryTags ? { dietaryTags: i.dietaryTags.filter((tag) => !off.includes(tag)) } : {}),
+    };
+  };
   const o = (name, priceDelta = 0, isDefault = false) => ({ name, priceDelta, isDefault });
   // The rolls a set is made of, listed lightest to richest: the order they are handed over and eaten.
   // The website numbers a set's places in this order, so keep it when you add or move a roll.
@@ -109,7 +152,7 @@ try {
   const A = (codes, may = []) => ({ allergenInfo: 'provided', allergens: [...codes.map((code) => ({ code, level: 'contains' })), ...may.map((code) => ({ code, level: 'may_contain' }))] });
   const v = (name, price) => ({ name, price });
   const ids = {};
-  const item = async (i) => { ids[i.name] = (await call('restaurant_admin_save_item', { p_item: { allowInstructions: true, ...i } })).id; return ids[i.name]; };
+  const item = async (i) => { ids[i.name] = (await call('restaurant_admin_save_item', { p_item: { allowInstructions: true, ...withOptions(i) } })).id; return ids[i.name]; };
   // Every roll comes with soy on the side (soybeans, gluten unless tamari is chosen). A set holds
   // whichever rolls are chosen, so it declares their allergens as "may contain".
   const SOY = ['soybeans', 'gluten'];
